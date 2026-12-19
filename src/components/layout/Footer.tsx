@@ -7,8 +7,7 @@ export function Footer() {
         <div className="footer-brand">
           <Logo />
           <p>
-            An education-first destination for understanding financial
-            possibilities with more clarity and less noise.
+            Explore smarter financial solutions across investments, loans, trading platforms, and exchange services.
           </p>
         </div>
         <div>
